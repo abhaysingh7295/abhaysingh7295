@@ -20,13 +20,21 @@ I design, develop and maintain business applications and lead engineering teams 
 | Cloud & DevOps | AWS (EC2, S3, RDS), Docker, Linux, Git, GitHub Actions, CI/CD |
 | Engineering | System design, API integration, code reviews, performance, security |
 
-## Selected engineering work
+## Project portfolio
 
-- **Enterprise reporting platform:** custom WordPress plugins, team-directory filters, social sharing and cross-tab session management.
-- **Booking and learning platforms:** provider discovery, scheduling, mobile deep links and timezone handling.
-- **Billing and accounting:** GST invoicing, printable dispatch documents, business workflows and reporting.
-- **Healthcare application:** legacy PHP API modernization and Firebase Cloud Messaging migration to HTTP v1.
-- **[AI voice billing](https://github.com/abhaysingh7295/ai-voice-billing#readme):** an in-development prototype exploring speech transcription and editable invoice generation. The project README covers architecture, prerequisites, local installation, demo usage and testing.
+Selected professional projects and my contributions. Source code for private repositories, customer data, credentials and internal implementation details remain confidential.
+
+| Project | Contribution |
+| --- | --- |
+| QS Hub / Hub2 | Enterprise reporting, WordPress plugins and session management (VihaTech client assignment). |
+| Nayku | Booking, scheduling and provider discovery. |
+| Maganlal & Co | Laravel billing and GST invoices. |
+| MIHP EMR | Healthcare web/mobile APIs and Firebase. |
+| Songadh Pathshala | Education and student management. |
+| VehiclePe | Digital parking and vendor access. |
+| [AI Voice Billing](https://github.com/abhaysingh7295/ai-voice-billing#readme) | React, Node.js and MySQL. In development. The public README documents architecture, installation, demo usage and testing limitations. |
+
+Private project architecture and engineering contributions can be discussed during interviews without sharing confidential client code or records.
 
 ## Technical leadership
 
@@ -34,8 +42,6 @@ I design, develop and maintain business applications and lead engineering teams 
 - Code reviews, mentoring and collaboration with cross-functional teams of 5–10
 - API and database design, legacy modernization and production support
 - Cloud deployment, reliability, security and performance improvement
-
-Some professional projects are maintained in private repositories. Their source code and client data are not shared publicly.
 
 ## Let's connect
 
