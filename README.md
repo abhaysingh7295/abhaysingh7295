@@ -26,7 +26,7 @@ I design, develop and maintain business applications and lead engineering teams 
 - **Booking and learning platforms:** provider discovery, scheduling, mobile deep links and timezone handling.
 - **Billing and accounting:** GST invoicing, printable dispatch documents, business workflows and reporting.
 - **Healthcare application:** legacy PHP API modernization and Firebase Cloud Messaging migration to HTTP v1.
-- **AI voice billing:** an in-development prototype exploring speech transcription and editable invoice generation.
+- **[AI voice billing](https://github.com/abhaysingh7295/ai-voice-billing#readme):** an in-development prototype exploring speech transcription and editable invoice generation. The project README covers architecture, prerequisites, local installation, demo usage and testing.
 
 ## Technical leadership
 
