@@ -64,6 +64,25 @@ A development-stage project that turns spoken item requests into editable, catal
 
 ## Core technology stack
 
+<p align="center">
+  <img src="assets/tech/php.svg" width="48" height="48" alt="PHP" title="PHP">
+  <img src="assets/tech/laravel.svg" width="48" height="48" alt="Laravel" title="Laravel">
+  <img src="assets/tech/nodejs.svg" width="48" height="48" alt="Node.js" title="Node.js">
+  <img src="assets/tech/react.svg" width="48" height="48" alt="React" title="React">
+  <img src="assets/tech/wordpress.svg" width="48" height="48" alt="WordPress" title="WordPress">
+  <img src="assets/tech/mysql.svg" width="48" height="48" alt="MySQL" title="MySQL">
+  <img src="assets/tech/amazonwebservices.svg" width="48" height="48" alt="AWS" title="AWS"><br>
+  <img src="assets/tech/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/tech/mongodb.svg" width="48" height="48" alt="MongoDB" title="MongoDB">
+  <img src="assets/tech/docker.svg" width="48" height="48" alt="Docker" title="Docker">
+  <img src="assets/tech/git.svg" width="48" height="48" alt="Git" title="Git">
+  <img src="assets/tech/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
+  <img src="assets/tech/angular.svg" width="48" height="48" alt="Angular" title="Angular">
+  <img src="assets/tech/githubactions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions">
+</p>
+
+<sub>Technology marks identify their products; [icon attribution](assets/tech/LICENSE.txt).</sub>
+
 <table>
   <tr><td><strong>Backend &amp; APIs</strong></td><td>PHP · Laravel · Node.js · Express · WordPress · CodeIgniter · REST APIs</td></tr>
   <tr><td><strong>Frontend</strong></td><td>React · JavaScript · Angular · HTML · CSS · Bootstrap</td></tr>
