@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+<title id="title">Abhay Kumar Singh | Senior Full Stack Developer and Technical Lead</title>
+<desc id="desc">13+ years of engineering experience. Software architecture, development and technical leadership.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1528"/><stop offset="1" stop-color="#142B43"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#64E0D2"/><stop offset="1" stop-color="#82AFFF"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9CB7D4" stroke-opacity=".075"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+<path d="M0 12H1200" stroke="url(#accent)" stroke-width="5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <rect x="48" y="44" width="249" height="31" rx="15.5" fill="#17394D" stroke="#47BDB1" stroke-opacity=".55"/>
+  <circle cx="65" cy="59.5" r="4" fill="#64E0D2"/>
+  <text x="78" y="65" fill="#B8F4ED" font-size="14" font-weight="700" letter-spacing="1.4">OPEN TO OPPORTUNITIES</text>
+  <text x="48" y="140" fill="#FFFFFF" font-size="58" font-weight="700" letter-spacing="-1.4">Abhay Kumar Singh</text>
+  <text x="50" y="182" fill="#9CDDE6" font-size="25" font-weight="700">Senior Full Stack Developer · Technical Lead</text>
+  <text x="50" y="222" fill="#D5E0F0" font-size="21">Software architecture, scalable applications &amp; team leadership</text>
+  <path d="M50 247H740" stroke="#3B536C"/>
+  <text x="50" y="289" fill="#FFFFFF" font-size="29" font-weight="700">13+ years</text>
+  <text x="191" y="287" fill="#9FB2CB" font-size="18">of software engineering</text>
+  <text x="457" y="287" fill="#9FB2CB" font-size="18">Indore, India · Remote</text>
+</g>
+<g transform="translate(835 45)" font-family="Arial, Helvetica, sans-serif">
+ <rect width="315" height="247" rx="16" fill="#101F34" stroke="#39536E"/>
+ <text x="22" y="31" fill="#90A7BD" font-size="12" font-weight="700" letter-spacing="1.7">ENGINEERING SYSTEMS</text>
+ <g fill="none" stroke="#7195B6" stroke-width="1.8"><path d="M157 86V106M78 147V173M236 147V173M157 106H78V116M157 106H236V116"/></g>
+ <rect x="98" y="47" width="118" height="39" rx="8" fill="#214259" stroke="#64E0D2"/>
+ <text x="157" y="71" text-anchor="middle" fill="#C6FFF9" font-size="14" font-weight="700">Application</text>
+ <rect x="20" y="116" width="116" height="35" rx="8" fill="#1C2E47" stroke="#82AFFF"/>
+ <rect x="179" y="116" width="116" height="35" rx="8" fill="#1C2E47" stroke="#82AFFF"/>
+ <text x="78" y="138" fill="#E6EFFF" font-size="13" text-anchor="middle">APIs</text>
+ <text x="237" y="138" fill="#E6EFFF" font-size="13" text-anchor="middle">Data</text>
+ <rect x="20" y="173" width="116" height="37" rx="8" fill="#1B3644" stroke="#47BDB1"/>
+ <rect x="179" y="173" width="116" height="37" rx="8" fill="#1B3644" stroke="#47BDB1"/>
+ <text x="78" y="196" fill="#D4F8EE" font-size="13" text-anchor="middle">Security</text>
+ <text x="237" y="196" fill="#D4F8EE" font-size="13" text-anchor="middle">Reliability</text>
+ <text x="157" y="231" fill="#A6B6CA" text-anchor="middle" font-size="12">Design · Build · Improve</text>
+</g>
+</svg>

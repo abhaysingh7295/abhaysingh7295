@@ -1,48 +1,99 @@
-# Abhay Kumar Singh
+<div align="center">
+  <img src="assets/engineering-banner.svg" width="100%" alt="Abhay Kumar Singh — Senior Full Stack Developer, Technical Lead, 13+ years of software engineering experience.">
+  <h3>Senior Full Stack Developer · Technical Lead · Solution Architecture</h3>
+  <p>Building reliable business applications and helping engineering teams deliver from idea to production.</p>
+  <a href="https://adyantinfotech.com/abhay-portfolio/"><img src="assets/view-portfolio.svg" width="210" alt="View my professional portfolio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/abhaysingh7295/"><img src="assets/connect.svg" width="210" alt="Connect with me on LinkedIn"></a>
+  <p><strong>Indore, India</strong> · Open to senior engineering roles, remote collaboration and project discussions</p>
+</div>
 
-**Senior Full Stack Developer | Technical Lead | Solution Architecture**
+---
 
-Indore, India · 13+ years of software engineering experience
+## What I bring
 
-[Connect on LinkedIn](https://www.linkedin.com/in/abhaysingh7295/)
+I combine **13+ years of hands-on software development** with technical leadership. I work with business stakeholders and engineering teams to understand requirements, choose practical architectures, build maintainable solutions and improve systems in production.
 
-## About me
+| Build | Design | Lead |
+| :--- | :--- | :--- |
+| Full-stack web apps, APIs and integrations | Application architecture, data models and scalability | Delivery planning, code review and mentoring |
+| PHP/Laravel, Node.js, React, WordPress | Security, performance, reliability | Cross-functional collaboration and engineering quality |
 
-I design, develop and maintain business applications and lead engineering teams from requirements through production delivery. My focus is building reliable systems, improving legacy applications and helping teams deliver maintainable software.
+## Featured project experience
 
-## Technical expertise
+Concrete examples of my contributions across industries. For more screens and project details, see my [professional portfolio](https://adyantinfotech.com/abhay-portfolio/).
 
-| Area | Technologies |
-| --- | --- |
-| Backend & APIs | PHP, Laravel, CodeIgniter, WordPress, Node.js, Express.js, REST APIs |
-| Frontend | React.js, Angular, JavaScript, HTML, CSS, Bootstrap |
-| Databases | MySQL, PostgreSQL, MongoDB, SQL |
-| Cloud & DevOps | AWS (EC2, S3, RDS), Docker, Linux, Git, GitHub Actions, CI/CD |
-| Engineering | System design, API integration, code reviews, performance, security |
+### 01 · QS Hub / Hub2 — enterprise reporting
+**WordPress · PHP · JavaScript · Reporting and integrations**
 
-## Project portfolio
+Worked on enterprise reporting and custom WordPress extensions during my VihaTech client assignment, including session management, directory filtering and content-sharing features.
 
-Selected professional projects and my contributions. Source code for private repositories, customer data, credentials and internal implementation details remain confidential.
+### 02 · Nayku — booking and scheduling platform
+**PHP · JavaScript · MySQL · API integrations**
 
-| Project | Contribution |
-| --- | --- |
-| QS Hub / Hub2 | Enterprise reporting, WordPress plugins and session management (VihaTech client assignment). |
-| Nayku | Booking, scheduling and provider discovery. |
-| Maganlal & Co | Laravel billing and GST invoices. |
-| MIHP EMR | Healthcare web/mobile APIs and Firebase. |
-| Songadh Pathshala | Education and student management. |
-| VehiclePe | Digital parking and vendor access. |
-| [AI Voice Billing](https://github.com/abhaysingh7295/ai-voice-billing#readme) | React, Node.js and MySQL. In development. The public README documents architecture, installation, demo usage and testing limitations. |
+Contributed to provider discovery, booking and scheduling workflows, tutor pages and mobile deep-link integration. Focused on practical user journeys and reliable application behavior.
 
-Private project architecture and engineering contributions can be discussed during interviews without sharing confidential client code or records.
+### 03 · Maganlal & Co — billing and dispatch application
+**Laravel · MySQL · GST invoicing · Reporting**
 
-## Technical leadership
+Built business workflows for GST/non-GST invoices, gate passes, margin review and printable documents.
 
-- System design, sprint planning and delivery coordination
-- Code reviews, mentoring and collaboration with cross-functional teams of 5–10
-- API and database design, legacy modernization and production support
-- Cloud deployment, reliability, security and performance improvement
+### 04 · [AI Voice Billing — grocery management demo](https://github.com/abhaysingh7295/ai-voice-billing#readme)
+**React · Node.js · Express · MySQL · Speech-to-text**
 
-## Let's connect
+A development-stage project that turns spoken item requests into editable, catalog-backed billing proposals. Explore the public architecture, setup steps and documented testing limits. Real invoicing and payments are not enabled in the demo.
 
-I am interested in senior full-stack engineering, technical leadership and solution architecture opportunities. Reach out via [LinkedIn](https://www.linkedin.com/in/abhaysingh7295/).
+### More professional work
+
+| Project | What I contributed |
+| :--- | :--- |
+| MIHP EMR | Healthcare web/mobile APIs and Firebase notification migration |
+| Songadh Pathshala | Course administration, student records and learning modules |
+| VehiclePe | Digital parking workflows and vendor access |
+
+### Recently shipped product work
+
+| Product | Explore |
+| :--- | :--- |
+| Browser-based utility platform | [Document, image and data tools](https://ease.adyantinfotech.com/) |
+| Browser-based video studio | [Video tools and editor](https://studio.adyantinfotech.com/) |
+
+*Customer code, production data and confidential implementation details remain private. I can discuss my contributions and architecture decisions without exposing client information.*
+
+---
+
+## Core technology stack
+
+<table>
+  <tr><td><strong>Backend &amp; APIs</strong></td><td>PHP · Laravel · Node.js · Express · WordPress · CodeIgniter · REST APIs</td></tr>
+  <tr><td><strong>Frontend</strong></td><td>React · JavaScript · Angular · HTML · CSS · Bootstrap</td></tr>
+  <tr><td><strong>Databases</strong></td><td>MySQL · PostgreSQL · MongoDB · SQL</td></tr>
+  <tr><td><strong>Cloud &amp; DevOps</strong></td><td>AWS EC2 · S3 · RDS · Docker · Linux · Git · GitHub Actions · CI/CD</td></tr>
+  <tr><td><strong>Engineering</strong></td><td>System design · API integrations · Security · Performance · Code review · Testing</td></tr>
+</table>
+
+## How I approach engineering
+
+```text
+Business requirements
+        ↓
+Practical architecture & data model
+        ↓
+Development → code review → testing
+        ↓
+Deployment → monitoring → improvement
+```
+
+- Start simple; measure bottlenecks before scaling.
+- Prefer maintainable, secure systems over unnecessary complexity.
+- Review code, share knowledge and help teams deliver consistently.
+
+## Let's build something useful
+
+I'm interested in **Senior Full Stack Developer, Technical Lead and Solution Architecture** opportunities, as well as discussions about building or modernizing business software.
+
+<div align="center">
+  <a href="https://adyantinfotech.com/abhay-portfolio/"><img src="assets/view-portfolio.svg" width="210" alt="View my projects and portfolio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/abhaysingh7295/"><img src="assets/connect.svg" width="210" alt="Discuss a role or project on LinkedIn"></a>
+</div>
