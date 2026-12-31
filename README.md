@@ -2,7 +2,7 @@
   <img src="assets/engineering-banner.svg" width="100%" alt="Abhay Kumar Singh — Senior Full Stack Developer, Technical Lead, 13+ years of software engineering experience.">
   <h3>Senior Full Stack Developer · Technical Lead · Solution Architecture</h3>
   <p>Building reliable business applications and helping engineering teams deliver from idea to production.</p>
-  <a href="https://adyantinfotech.com/abhay-portfolio/"><img src="assets/portfolio.svg" width="210" alt="View my professional portfolio"></a>
+  <a href="https://adyantinfotech.com/abhay-portfolio/"><img src="assets/view-portfolio.svg" width="210" alt="View my professional portfolio"></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/abhaysingh7295/"><img src="assets/connect.svg" width="210" alt="Connect with me on LinkedIn"></a>
   <p><strong>Indore, India</strong> · Open to senior engineering roles, remote collaboration and project discussions</p>
@@ -93,7 +93,7 @@ Deployment → monitoring → improvement
 I'm interested in **Senior Full Stack Developer, Technical Lead and Solution Architecture** opportunities, as well as discussions about building or modernizing business software.
 
 <div align="center">
-  <a href="https://adyantinfotech.com/abhay-portfolio/"><img src="assets/portfolio.svg" width="210" alt="View my projects and portfolio"></a>
+  <a href="https://adyantinfotech.com/abhay-portfolio/"><img src="assets/view-portfolio.svg" width="210" alt="View my projects and portfolio"></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/abhaysingh7295/"><img src="assets/connect.svg" width="210" alt="Discuss a role or project on LinkedIn"></a>
 </div>
